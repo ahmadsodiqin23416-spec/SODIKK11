@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk - Toko Bangunan SODIKK</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-wrapper">
+        <div class="logo">
+          <i class="fas fa-hammer"></i>
+          <span>SODIKK Bangunan</span>
+        </div>
+        
+        <ul class="nav-menu">
+          <li><a href="/">Beranda</a></li>
+          <li><a href="/produk">Produk</a></li>
+          <li><a href="/tentang">Tentang Kami</a></li>
+          <li><a href="/kontak">Kontak</a></li>
+        </ul>
+        
+        <div class="nav-icons">
+          <a href="#" class="icon-link search-icon" title="Cari">
+            <i class="fas fa-search"></i>
+          </a>
+          <a href="/keranjang" class="icon-link cart-icon" title="Keranjang">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+          <a href="/akun" class="icon-link account-icon" title="Akun">
+            <i class="fas fa-user"></i>
+          </a>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="/">Beranda</a> / <span>Produk</span>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <section class="products-section">
+    <div class="container">
+      <div class="products-layout">
+        <!-- SIDEBAR FILTER -->
+        <aside class="sidebar">
+          <h3>Filter Produk</h3>
+          
+          <div class="filter-group">
+            <h4>Kategori</h4>
+            <div id="categoryFilter">
+              <!-- Kategori akan dimuat dari JavaScript -->
+            </div>
+          </div>
+          
+          <div class="filter-group">
+            <h4>Harga</h4>
+            <div class="price-filter">
+              <label>
+                Harga Minimum (Rp)
+                <input type="number" id="minPrice" placeholder="0">
+              </label>
+              <label>
+                Harga Maksimum (Rp)
+                <input type="number" id="maxPrice" placeholder="1000000">
+              </label>
+              <button class="btn btn-secondary btn-sm" id="filterBtn">Filter</button>
+            </div>
+          </div>
+          
+          <div class="filter-group">
+            <h4>Rating</h4>
+            <label>
+              <input type="checkbox" value="5"> ★★★★★ 5 Bintang
+            </label>
+            <label>
+              <input type="checkbox" value="4"> ★★★★☆ 4 Bintang ke atas
+            </label>
+            <label>
+              <input type="checkbox" value="3"> ★★★☆☆ 3 Bintang ke atas
+            </label>
+          </div>
+        </aside>
+
+        <!-- PRODUCTS -->
+        <div class="products-main">
+          <div class="products-header">
+            <div class="search-bar">
+              <input type="text" id="searchInput" placeholder="Cari produk...">
+              <button><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="sort-options">
+              <label for="sortBy">Urutkan:</label>
+              <select id="sortBy">
+                <option value="terbaru">Terbaru</option>
+                <option value="harga-rendah">Harga: Rendah ke Tinggi</option>
+                <option value="harga-tinggi">Harga: Tinggi ke Rendah</option>
+                <option value="rating">Rating Tertinggi</option>
+                <option value="populer">Paling Populer</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="products-grid" id="productsGrid">
+            <!-- Produk akan dimuat dari JavaScript -->
+          </div>
+          
+          <div id="noProducts" class="no-products" style="display: none;">
+            <i class="fas fa-inbox"></i>
+            <p>Produk tidak ditemukan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DETAIL PRODUK -->
+  <div class="modal" id="productModal">
+    <div class="modal-content product-modal-content">
+      <span class="close">&times;</span>
+      <div class="modal-body" id="modalBody">
+        <!-- Detail produk akan dimuat dari JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h4>SODIKK Bangunan</h4>
+          <p>Toko bangunan online terpercaya menyediakan berbagai kebutuhan material bangunan berkualitas tinggi.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Produk</h4>
+          <ul>
+            <li><a href="#">Keramik</a></li>
+            <li><a href="#">Cat & Coating</a></li>
+            <li><a href="#">Besi & Baja</a></li>
+            <li><a href="#">Kayu & Rangka</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Perusahaan</h4>
+          <ul>
+            <li><a href="/tentang">Tentang Kami</a></li>
+            <li><a href="/kontak">Hubungi Kami</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Hubungi Kami</h4>
+          <ul>
+            <li><i class="fas fa-phone"></i> (021) 8123-4567</li>
+            <li><i class="fas fa-envelope"></i> info@sodikk.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> Jl. Bangunan No. 123, Jakarta</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 SODIKK Bangunan. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/produk.js"></script>
+</body>
+</html>

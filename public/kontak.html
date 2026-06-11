@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hubungi Kami - Toko Bangunan SODIKK</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-wrapper">
+        <div class="logo">
+          <i class="fas fa-hammer"></i>
+          <span>SODIKK Bangunan</span>
+        </div>
+        
+        <ul class="nav-menu">
+          <li><a href="/">Beranda</a></li>
+          <li><a href="/produk">Produk</a></li>
+          <li><a href="/tentang">Tentang Kami</a></li>
+          <li><a href="/kontak">Kontak</a></li>
+        </ul>
+        
+        <div class="nav-icons">
+          <a href="/keranjang" class="icon-link cart-icon" title="Keranjang">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="/">Beranda</a> / <span>Hubungi Kami</span>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container">
+      <h1 class="section-title">Hubungi Kami</h1>
+      
+      <div class="contact-layout">
+        <!-- CONTACT FORM -->
+        <div class="contact-form-wrapper">
+          <h2>Kirim Pesan</h2>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Nama Lengkap *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Subjek *</label>
+              <input type="text" id="subject" name="subject" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Pesan *</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          </form>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <aside class="contact-info">
+          <h2>Informasi Kontak</h2>
+          
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Alamat</h4>
+              <p>Jl. Bangunan No. 123<br>Kelapa Gading, Jakarta Utara 14240</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Telepon</h4>
+              <p>(021) 8123-4567<br>(021) 8765-4321</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>info@sodikk.com<br>support@sodikk.com</p>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Jam Operasional</h4>
+              <p>Senin - Jumat: 08:00 - 17:00 WIB<br>Sabtu: 08:00 - 14:00 WIB<br>Minggu: Tutup</p>
+            </div>
+          </div>
+          
+          <h3 style="margin-top: 30px;">Ikuti Kami</h3>
+          <div class="social-links" style="font-size: 24px;">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </aside>
+      </div>
+
+      <!-- MAP -->
+      <div class="contact-map" style="margin-top: 50px;">
+        <h2>Lokasi Kami</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322193!2d106.88830841476718!3d-6.1753974954447855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a1234567890%3A0x1234567890abcdef!2sJl.%20Bangunan%20No.%20123!5e0!3m2!1sid!2sid!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="faq-section">
+    <div class="container">
+      <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+      
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Apa garansi produk SODIKK?</h4>
+          <p>Semua produk SODIKK 100% original dengan garansi resmi dari manufacturer. Jika ada cacat produksi, kami siap mengganti tanpa biaya.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Berapa lama pengiriman?</h4>
+          <p>Pengiriman standar 5-7 hari kerja, Express 1-2 hari, dan Same Day untuk area Jakarta (order sebelum jam 12 siang).</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Apakah ada biaya tambahan?</h4>
+          <p>Tidak ada biaya tersembunyi. Semua biaya termasuk pajak dan ongkir (sesuai pilihan pengiriman) sudah ditampilkan saat checkout.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Bagaimana jika produk rusak saat pengiriman?</h4>
+          <p>Hubungi customer service kami segera. Kami akan mengirim replacement tanpa biaya tambahan atau mengembalikan uang Anda.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Metode pembayaran apa saja yang tersedia?</h4>
+          <p>Kami menerima Transfer Bank, E-Wallet (Dana, OVO, LINKAJA), Kartu Kredit, dan Bayar di Tempat (COD) untuk area tertentu.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h4><i class="fas fa-question-circle"></i> Apakah ada diskon untuk pembelian dalam jumlah besar?</h4>
+          <p>Ya, hubungi tim sales kami untuk penawaran harga khusus untuk pembelian dalam jumlah besar atau project komersial.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h4>SODIKK Bangunan</h4>
+          <p>Toko bangunan online terpercaya menyediakan berbagai kebutuhan material bangunan berkualitas tinggi.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Perusahaan</h4>
+          <ul>
+            <li><a href="/tentang">Tentang Kami</a></li>
+            <li><a href="/kontak">Hubungi Kami</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Hubungi Kami</h4>
+          <ul>
+            <li><i class="fas fa-phone"></i> (021) 8123-4567</li>
+            <li><i class="fas fa-envelope"></i> info@sodikk.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> Jl. Bangunan No. 123, Jakarta</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 SODIKK Bangunan. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/kontak.js"></script>
+</body>
+</html>

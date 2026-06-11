@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akun Saya - Toko Bangunan SODIKK</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-wrapper">
+        <div class="logo">
+          <i class="fas fa-hammer"></i>
+          <span>SODIKK Bangunan</span>
+        </div>
+        
+        <ul class="nav-menu">
+          <li><a href="/">Beranda</a></li>
+          <li><a href="/produk">Produk</a></li>
+          <li><a href="/tentang">Tentang Kami</a></li>
+          <li><a href="/kontak">Kontak</a></li>
+        </ul>
+        
+        <div class="nav-icons">
+          <a href="/keranjang" class="icon-link cart-icon" title="Keranjang">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="/">Beranda</a> / <span>Akun Saya</span>
+    </div>
+  </div>
+
+  <!-- ACCOUNT SECTION -->
+  <section class="account-section">
+    <div class="container">
+      <h1 class="section-title">Akun Saya</h1>
+      
+      <div class="account-layout">
+        <!-- SIDEBAR MENU -->
+        <aside class="account-sidebar">
+          <div class="user-profile">
+            <img src="https://via.placeholder.com/100" alt="Avatar" class="avatar">
+            <h3 id="userName">Ahmad Wijaya</h3>
+            <p id="userEmail">ahmad@example.com</p>
+          </div>
+          
+          <nav class="account-menu">
+            <a href="#" class="menu-item active" data-tab="dashboard">
+              <i class="fas fa-tachometer-alt"></i> Dashboard
+            </a>
+            <a href="#" class="menu-item" data-tab="orders">
+              <i class="fas fa-shopping-bag"></i> Pesanan Saya
+            </a>
+            <a href="#" class="menu-item" data-tab="profile">
+              <i class="fas fa-user"></i> Profil
+            </a>
+            <a href="#" class="menu-item" data-tab="address">
+              <i class="fas fa-map-marker-alt"></i> Alamat
+            </a>
+            <a href="#" class="menu-item" data-tab="payment">
+              <i class="fas fa-credit-card"></i> Metode Pembayaran
+            </a>
+            <a href="#" class="menu-item" data-tab="wishlist">
+              <i class="fas fa-heart"></i> Wishlist
+            </a>
+            <a href="#" class="menu-item" data-tab="settings">
+              <i class="fas fa-cog"></i> Pengaturan
+            </a>
+            <hr>
+            <a href="#" class="menu-item logout-btn">
+              <i class="fas fa-sign-out-alt"></i> Keluar
+            </a>
+          </nav>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <div class="account-content">
+          <!-- DASHBOARD TAB -->
+          <div class="tab-content active" id="dashboard-tab">
+            <h2>Selamat Datang Kembali, Ahmad!</h2>
+            
+            <div class="dashboard-stats">
+              <div class="stat-card">
+                <i class="fas fa-shopping-bag"></i>
+                <div>
+                  <h4>5</h4>
+                  <p>Total Pesanan</p>
+                </div>
+              </div>
+              <div class="stat-card">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <h4>2</h4>
+                  <p>Pesanan Aktif</p>
+                </div>
+              </div>
+              <div class="stat-card">
+                <i class="fas fa-check"></i>
+                <div>
+                  <h4>3</h4>
+                  <p>Pesanan Selesai</p>
+                </div>
+              </div>
+              <div class="stat-card">
+                <i class="fas fa-heart"></i>
+                <div>
+                  <h4>12</h4>
+                  <p>Item Wishlist</p>
+                </div>
+              </div>
+            </div>
+
+            <h3 style="margin-top: 40px;">Pesanan Terakhir</h3>
+            <table class="recent-orders">
+              <thead>
+                <tr>
+                  <th>No. Pesanan</th>
+                  <th>Tanggal</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#ORD-2024-001</td>
+                  <td>15 Juni 2024</td>
+                  <td>Rp 1.250.000</td>
+                  <td><span class="badge badge-pending">Pending</span></td>
+                  <td><a href="#">Lihat Detail</a></td>
+                </tr>
+                <tr>
+                  <td>#ORD-2024-002</td>
+                  <td>14 Juni 2024</td>
+                  <td>Rp 850.000</td>
+                  <td><span class="badge badge-processing">Diproses</span></td>
+                  <td><a href="#">Lihat Detail</a></td>
+                </tr>
+                <tr>
+                  <td>#ORD-2024-003</td>
+                  <td>10 Juni 2024</td>
+                  <td>Rp 2.100.000</td>
+                  <td><span class="badge badge-shipped">Dikirim</span></td>
+                  <td><a href="#">Lihat Detail</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- ORDERS TAB -->
+          <div class="tab-content" id="orders-tab">
+            <h2>Pesanan Saya</h2>
+            
+            <div class="order-filter">
+              <button class="filter-btn active">Semua</button>
+              <button class="filter-btn">Pending</button>
+              <button class="filter-btn">Diproses</button>
+              <button class="filter-btn">Dikirim</button>
+              <button class="filter-btn">Selesai</button>
+              <button class="filter-btn">Dibatalkan</button>
+            </div>
+
+            <div class="orders-list">
+              <div class="order-card">
+                <div class="order-header">
+                  <h4>#ORD-2024-001</h4>
+                  <span class="badge badge-pending">Pending</span>
+                </div>
+                <div class="order-body">
+                  <p><strong>Tanggal:</strong> 15 Juni 2024</p>
+                  <p><strong>Total:</strong> Rp 1.250.000</p>
+                  <p><strong>Produk:</strong> 3 item</p>
+                </div>
+                <div class="order-footer">
+                  <button class="btn btn-secondary btn-sm">Lihat Detail</button>
+                  <button class="btn btn-secondary btn-sm">Batalkan</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROFILE TAB -->
+          <div class="tab-content" id="profile-tab">
+            <h2>Edit Profil</h2>
+            
+            <form class="profile-form">
+              <div class="form-group">
+                <label for="profileName">Nama Lengkap</label>
+                <input type="text" id="profileName" value="Ahmad Wijaya">
+              </div>
+              
+              <div class="form-group">
+                <label for="profileEmail">Email</label>
+                <input type="email" id="profileEmail" value="ahmad@example.com">
+              </div>
+              
+              <div class="form-group">
+                <label for="profilePhone">Nomor Telepon</label>
+                <input type="tel" id="profilePhone" value="+62 812 3456 7890">
+              </div>
+              
+              <div class="form-group">
+                <label for="profileGender">Jenis Kelamin</label>
+                <select id="profileGender">
+                  <option>Laki-laki</option>
+                  <option>Perempuan</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="profileDOB">Tanggal Lahir</label>
+                <input type="date" id="profileDOB" value="1990-01-15">
+              </div>
+              
+              <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+            </form>
+          </div>
+
+          <!-- ADDRESS TAB -->
+          <div class="tab-content" id="address-tab">
+            <h2>Alamat Saya</h2>
+            
+            <button class="btn btn-primary" style="margin-bottom: 20px;">
+              <i class="fas fa-plus"></i> Tambah Alamat Baru
+            </button>
+
+            <div class="addresses-list">
+              <div class="address-card">
+                <div class="address-header">
+                  <h4>Rumah</h4>
+                  <span class="badge">Default</span>
+                </div>
+                <p>Jl. Bangunan No. 123, Kelapa Gading, Jakarta Utara 14240</p>
+                <div class="address-actions">
+                  <button class="btn btn-secondary btn-sm">Edit</button>
+                  <button class="btn btn-danger btn-sm">Hapus</button>
+                </div>
+              </div>
+
+              <div class="address-card">
+                <div class="address-header">
+                  <h4>Kantor</h4>
+                </div>
+                <p>Jl. Industri No. 456, Jakarta Barat 11520</p>
+                <div class="address-actions">
+                  <button class="btn btn-secondary btn-sm">Set Default</button>
+                  <button class="btn btn-secondary btn-sm">Edit</button>
+                  <button class="btn btn-danger btn-sm">Hapus</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- WISHLIST TAB -->
+          <div class="tab-content" id="wishlist-tab">
+            <h2>Wishlist Saya</h2>
+            
+            <div class="wishlist-grid">
+              <div class="wishlist-item">
+                <img src="https://via.placeholder.com/200" alt="Produk">
+                <h4>Keramik Lantai Premium</h4>
+                <p class="price">Rp 85.000</p>
+                <div class="actions">
+                  <button class="btn btn-primary btn-sm">Beli</button>
+                  <button class="btn btn-danger btn-sm"><i class="fas fa-trash"></i></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SETTINGS TAB -->
+          <div class="tab-content" id="settings-tab">
+            <h2>Pengaturan Akun</h2>
+            
+            <div class="settings-group">
+              <h3>Privasi</h3>
+              <label class="checkbox-label">
+                <input type="checkbox" checked>
+                <span>Tampilkan profil saya di direktori</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" checked>
+                <span>Izinkan orang untuk menghubungi saya</span>
+              </label>
+            </div>
+
+            <div class="settings-group">
+              <h3>Notifikasi</h3>
+              <label class="checkbox-label">
+                <input type="checkbox" checked>
+                <span>Notifikasi Email untuk pesanan</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" checked>
+                <span>Notifikasi Email untuk promo</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span>Notifikasi SMS</span>
+              </label>
+            </div>
+
+            <div class="settings-group">
+              <h3>Keamanan</h3>
+              <button class="btn btn-secondary">Ubah Password</button>
+              <button class="btn btn-secondary">Verifikasi Email</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 SODIKK Bangunan. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/akun.js"></script>
+</body>
+</html>

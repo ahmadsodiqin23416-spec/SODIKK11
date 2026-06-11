@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Halaman Tidak Ditemukan</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    .error-page {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100vh - 200px);
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .error-page i {
+      font-size: 100px;
+      color: #FF6B35;
+      margin-bottom: 20px;
+    }
+    .error-page h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .error-page p {
+      color: #666;
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-wrapper">
+        <div class="logo">
+          <i class="fas fa-hammer"></i>
+          <span>SODIKK Bangunan</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="/">Beranda</a></li>
+          <li><a href="/produk">Produk</a></li>
+        </ul>
+        <div class="nav-icons">
+          <a href="/keranjang" class="icon-link cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="error-page">
+    <i class="fas fa-exclamation-circle"></i>
+    <h1>404</h1>
+    <p>Halaman yang Anda cari tidak ditemukan</p>
+    <a href="/" class="btn btn-primary">Kembali ke Beranda</a>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 SODIKK Bangunan. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

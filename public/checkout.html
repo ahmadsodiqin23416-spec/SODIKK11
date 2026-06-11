@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Toko Bangunan SODIKK</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-wrapper">
+        <div class="logo">
+          <i class="fas fa-hammer"></i>
+          <span>SODIKK Bangunan</span>
+        </div>
+        
+        <ul class="nav-menu">
+          <li><a href="/">Beranda</a></li>
+          <li><a href="/produk">Produk</a></li>
+          <li><a href="/tentang">Tentang Kami</a></li>
+          <li><a href="/kontak">Kontak</a></li>
+        </ul>
+        
+        <div class="nav-icons">
+          <a href="/keranjang" class="icon-link cart-icon" title="Keranjang">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="/">Beranda</a> / <a href="/keranjang">Keranjang</a> / <span>Checkout</span>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <section class="checkout-section">
+    <div class="container">
+      <h1 class="section-title">Checkout</h1>
+      
+      <div class="checkout-layout">
+        <!-- CHECKOUT FORM -->
+        <div class="checkout-form">
+          <form id="checkoutForm">
+            <!-- STEP 1: BIODATA PENGIRIMAN -->
+            <div class="checkout-step">
+              <h3><i class="fas fa-truck"></i> Data Pengiriman</h3>
+              
+              <div class="form-group">
+                <label for="customerName">Nama Lengkap *</label>
+                <input type="text" id="customerName" name="customerName" required>
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="customerEmail">Email *</label>
+                  <input type="email" id="customerEmail" name="customerEmail" required>
+                </div>
+                <div class="form-group">
+                  <label for="customerPhone">Nomor Telepon *</label>
+                  <input type="tel" id="customerPhone" name="customerPhone" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="address">Alamat Lengkap *</label>
+                <textarea id="address" name="address" rows="3" required></textarea>
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="city">Kota/Kabupaten *</label>
+                  <input type="text" id="city" name="city" required>
+                </div>
+                <div class="form-group">
+                  <label for="postalCode">Kode Pos *</label>
+                  <input type="text" id="postalCode" name="postalCode" required>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 2: METODE PENGIRIMAN -->
+            <div class="checkout-step">
+              <h3><i class="fas fa-box"></i> Metode Pengiriman</h3>
+              
+              <div class="shipping-options">
+                <label class="shipping-option">
+                  <input type="radio" name="shipping" value="standard" checked>
+                  <span class="option-content">
+                    <strong>Standar (5-7 hari)</strong>
+                    <small>Gratis untuk pembelian > Rp 500.000</small>
+                  </span>
+                  <span class="price" id="standardPrice">Gratis</span>
+                </label>
+                
+                <label class="shipping-option">
+                  <input type="radio" name="shipping" value="express">
+                  <span class="option-content">
+                    <strong>Express (1-2 hari)</strong>
+                    <small>Pengiriman cepat ke alamat Anda</small>
+                  </span>
+                  <span class="price">Rp 50.000</span>
+                </label>
+                
+                <label class="shipping-option">
+                  <input type="radio" name="shipping" value="same-day">
+                  <span class="option-content">
+                    <strong>Same Day (Hari yang sama)</strong>
+                    <small>Tersedia untuk area Jakarta</small>
+                  </span>
+                  <span class="price">Rp 100.000</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- STEP 3: METODE PEMBAYARAN -->
+            <div class="checkout-step">
+              <h3><i class="fas fa-credit-card"></i> Metode Pembayaran</h3>
+              
+              <div class="payment-options">
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="transfer-bank" checked>
+                  <span class="option-content">
+                    <strong><i class="fas fa-university"></i> Transfer Bank</strong>
+                    <small>Transfer ke rekening SODIKK Bangunan</small>
+                  </span>
+                </label>
+                
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="e-wallet">
+                  <span class="option-content">
+                    <strong><i class="fas fa-wallet"></i> E-Wallet</strong>
+                    <small>GCash, Dana, OVO, LINKAJA</small>
+                  </span>
+                </label>
+                
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="credit-card">
+                  <span class="option-content">
+                    <strong><i class="fas fa-credit-card"></i> Kartu Kredit</strong>
+                    <small>Visa, Mastercard, American Express</small>
+                  </span>
+                </label>
+                
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="cod">
+                  <span class="option-content">
+                    <strong><i class="fas fa-money-bill"></i> Bayar di Tempat (COD)</strong>
+                    <small>Bayar saat barang sampai</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" style="margin-top: 30px;">
+              <i class="fas fa-check"></i> Konfirmasi dan Bayar
+            </button>
+          </form>
+        </div>
+
+        <!-- ORDER SUMMARY -->
+        <aside class="order-summary">
+          <h3>Ringkasan Pesanan</h3>
+          
+          <div id="orderItems">
+            <!-- Item akan dimuat dari JavaScript -->
+          </div>
+          
+          <hr>
+          
+          <div class="summary-item">
+            <span>Subtotal:</span>
+            <span id="summarySubtotal">Rp 0</span>
+          </div>
+          <div class="summary-item">
+            <span>Ongkir:</span>
+            <span id="summaryShipping">Gratis</span>
+          </div>
+          <div class="summary-item">
+            <span>Pajak (10%):</span>
+            <span id="summaryTax">Rp 0</span>
+          </div>
+          
+          <hr>
+          
+          <div class="summary-item total">
+            <span>Total Bayar:</span>
+            <span id="totalBayar">Rp 0</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 SODIKK Bangunan. Semua hak dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/checkout.js"></script>
+</body>
+</html>

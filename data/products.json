@@ -1,0 +1,257 @@
+[
+  {
+    "id": "1",
+    "nama": "Keramik Lantai Premium 60x60",
+    "kategori": "Keramik",
+    "harga": 85000,
+    "hargaAsli": 120000,
+    "stok": 50,
+    "rating": 4.8,
+    "deskripsi": "Keramik lantai berkualitas premium dengan ukuran 60x60 cm, tahan lama dan mudah dibersihkan",
+    "gambar": "https://via.placeholder.com/400x400?text=Keramik+Lantai",
+    "spesifikasi": {
+      "ukuran": "60x60 cm",
+      "material": "Porcelain",
+      "ketebalan": "8mm",
+      "mutu": "Grade A"
+    }
+  },
+  {
+    "id": "2",
+    "nama": "Cat Dinding Putih 20 Liter",
+    "kategori": "Cat & Coating",
+    "harga": 250000,
+    "hargaAsli": 320000,
+    "stok": 100,
+    "rating": 4.7,
+    "deskripsi": "Cat dinding berkualitas tinggi, anti jamur, tahan lama hingga 10 tahun",
+    "gambar": "https://via.placeholder.com/400x400?text=Cat+Dinding",
+    "spesifikasi": {
+      "volume": "20 Liter",
+      "warna": "Putih",
+      "jenis": "Emulsion",
+      "coverage": "80-100 m²"
+    }
+  },
+  {
+    "id": "3",
+    "nama": "Besi Beton 10mm x 12m",
+    "kategori": "Besi & Baja",
+    "harga": 45000,
+    "hargaAsli": 60000,
+    "stok": 75,
+    "rating": 4.9,
+    "deskripsi": "Besi beton berkualitas tinggi, cocok untuk konstruksi rumah dan bangunan",
+    "gambar": "https://via.placeholder.com/400x400?text=Besi+Beton",
+    "spesifikasi": {
+      "diameter": "10mm",
+      "panjang": "12m",
+      "kualitas": "BJTU-32",
+      "berat": "7.4 kg/m"
+    }
+  },
+  {
+    "id": "4",
+    "nama": "Kayu Jati Papan 2x4 Inchi",
+    "kategori": "Kayu & Rangka",
+    "harga": 125000,
+    "hargaAsli": 160000,
+    "stok": 40,
+    "rating": 4.6,
+    "deskripsi": "Kayu jati pilihan untuk konstruksi dan dekorasi interior",
+    "gambar": "https://via.placeholder.com/400x400?text=Kayu+Jati",
+    "spesifikasi": {
+      "ukuran": "2x4 Inchi",
+      "panjang": "4m",
+      "jenis": "Kayu Jati",
+      "kualitas": "Grade 1"
+    }
+  },
+  {
+    "id": "5",
+    "nama": "Semen Gresik 50kg",
+    "kategori": "Material Dasar",
+    "harga": 68000,
+    "hargaAsli": 80000,
+    "stok": 200,
+    "rating": 4.5,
+    "deskripsi": "Semen berkualitas tinggi untuk konstruksi dan finishing",
+    "gambar": "https://via.placeholder.com/400x400?text=Semen",
+    "spesifikasi": {
+      "berat": "50kg",
+      "jenis": "Portland Cement",
+      "kualitas": "Grade OPC",
+      "kekuatan": "45 MPa"
+    }
+  },
+  {
+    "id": "6",
+    "nama": "Pasir Beton 1 Ton",
+    "kategori": "Material Dasar",
+    "harga": 150000,
+    "hargaAsli": 180000,
+    "stok": 100,
+    "rating": 4.4,
+    "deskripsi": "Pasir berkualitas tinggi untuk campuran beton dan plesteran",
+    "gambar": "https://via.placeholder.com/400x400?text=Pasir+Beton",
+    "spesifikasi": {
+      "volume": "1 Ton",
+      "jenis": "Pasir Beton",
+      "gradasi": "Medium",
+      "kadar_lumpur": "< 5%"
+    }
+  },
+  {
+    "id": "7",
+    "nama": "Kaca Tempered 8mm 100x100",
+    "kategori": "Kaca & Aksesoris",
+    "harga": 380000,
+    "hargaAsli": 450000,
+    "stok": 30,
+    "rating": 4.8,
+    "deskripsi": "Kaca tempered yang kuat, aman, dan tahan perubahan suhu",
+    "gambar": "https://via.placeholder.com/400x400?text=Kaca+Tempered",
+    "spesifikasi": {
+      "tebal": "8mm",
+      "ukuran": "100x100 cm",
+      "jenis": "Tempered",
+      "keamanan": "Standar SNI"
+    }
+  },
+  {
+    "id": "8",
+    "nama": "Pipa PVC 3 Inchi x 4m",
+    "kategori": "Pipa & Fitting",
+    "harga": 95000,
+    "hargaAsli": 120000,
+    "stok": 60,
+    "rating": 4.6,
+    "deskripsi": "Pipa PVC berkualitas untuk sistem perpipaan air dan drainase",
+    "gambar": "https://via.placeholder.com/400x400?text=Pipa+PVC",
+    "spesifikasi": {
+      "diameter": "3 Inchi",
+      "panjang": "4m",
+      "material": "PVC",
+      "tekanan": "10 bar"
+    }
+  },
+  {
+    "id": "9",
+    "nama": "Pintu Kayu Jati Solid",
+    "kategori": "Pintu & Jendela",
+    "harga": 450000,
+    "hargaAsli": 600000,
+    "stok": 20,
+    "rating": 4.7,
+    "deskripsi": "Pintu kayu jati solid dengan desain modern dan finishing bagus",
+    "gambar": "https://via.placeholder.com/400x400?text=Pintu+Kayu",
+    "spesifikasi": {
+      "material": "Kayu Jati",
+      "ukuran": "80x200 cm",
+      "tebal": "4.5 cm",
+      "kualitas": "Premium"
+    }
+  },
+  {
+    "id": "10",
+    "nama": "Jendela Aluminium & Kaca",
+    "kategori": "Pintu & Jendela",
+    "harga": 320000,
+    "hargaAsli": 400000,
+    "stok": 35,
+    "rating": 4.6,
+    "deskripsi": "Jendela aluminium dengan kaca bersih, tahan karat dan mudah dirawat",
+    "gambar": "https://via.placeholder.com/400x400?text=Jendela+Aluminium",
+    "spesifikasi": {
+      "material": "Aluminium",
+      "kaca": "Float",
+      "ukuran": "100x120 cm",
+      "tipe": "Sliding"
+    }
+  },
+  {
+    "id": "11",
+    "nama": "Genteng Keramik Merah Premium",
+    "kategori": "Atap & Finishing",
+    "harga": 3500,
+    "hargaAsli": 5000,
+    "stok": 5000,
+    "rating": 4.5,
+    "deskripsi": "Genteng keramik merah berkualitas tinggi, tahan lama dan indah",
+    "gambar": "https://via.placeholder.com/400x400?text=Genteng",
+    "spesifikasi": {
+      "jenis": "Keramik",
+      "warna": "Merah",
+      "ukuran": "27x40 cm",
+      "berat": "3.8 kg"
+    }
+  },
+  {
+    "id": "12",
+    "nama": "Lem Kayu Waterproof 1kg",
+    "kategori": "Lem & Perekat",
+    "harga": 35000,
+    "hargaAsli": 45000,
+    "stok": 150,
+    "rating": 4.4,
+    "deskripsi": "Lem kayu waterproof yang kuat dan tahan air untuk berbagai aplikasi",
+    "gambar": "https://via.placeholder.com/400x400?text=Lem+Kayu",
+    "spesifikasi": {
+      "volume": "1kg",
+      "jenis": "Waterproof",
+      "waktu": "Curing 12-24 jam",
+      "kekuatan": "Strong Bond"
+    }
+  },
+  {
+    "id": "13",
+    "nama": "Batu Bata Press 1000 Pcs",
+    "kategori": "Material Dasar",
+    "harga": 1200000,
+    "hargaAsli": 1500000,
+    "stok": 50,
+    "rating": 4.7,
+    "deskripsi": "Batu bata press berkualitas tinggi untuk konstruksi dinding",
+    "gambar": "https://via.placeholder.com/400x400?text=Batu+Bata",
+    "spesifikasi": {
+      "jumlah": "1000 Pcs",
+      "ukuran": "24x12x5.5 cm",
+      "kualitas": "Grade A",
+      "mutu": "Press"
+    }
+  },
+  {
+    "id": "14",
+    "nama": "Wallpaper Dinding Import",
+    "kategori": "Wallpaper & Finishing",
+    "harga": 75000,
+    "hargaAsli": 100000,
+    "stok": 80,
+    "rating": 4.6,
+    "deskripsi": "Wallpaper import berkualitas tinggi dengan berbagai pilihan desain",
+    "gambar": "https://via.placeholder.com/400x400?text=Wallpaper",
+    "spesifikasi": {
+      "dimensi": "53x1000 cm",
+      "bahan": "Vinyl",
+      "ketahanan": "Washable",
+      "desain": "Modern"
+    }
+  },
+  {
+    "id": "15",
+    "nama": "Lampu LED Hemat Energi 18W",
+    "kategori": "Listrik & Lighting",
+    "harga": 45000,
+    "hargaAsli": 65000,
+    "stok": 200,
+    "rating": 4.8,
+    "deskripsi": "Lampu LED hemat energi dengan life span panjang hingga 50.000 jam",
+    "gambar": "https://via.placeholder.com/400x400?text=Lampu+LED",
+    "spesifikasi": {
+      "watt": "18W",
+      "type": "LED Bulb",
+      "base": "E27",
+      "life_span": "50.000 jam"
+    }
+  }
+]
